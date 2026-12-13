@@ -4,7 +4,7 @@ game 'gta5'
 name 'forge-npwd-weather'
 author 'ForgeBox - PierreMoraes'
 description 'Weather Forecast App for Forge NPWD Phone'
-version '2.0.2'
+version '2.0.3'
 
 shared_scripts {
     '@pr_bridge/init.lua',
